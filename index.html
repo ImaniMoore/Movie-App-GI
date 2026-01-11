@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movie Madness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-900 text-white font-sans flex flex-col min-h-screen">
+    <!-- NAVBAR -->
+    <header class="bg-slate-950 shadow-md">
+      <nav
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <h1 class="text-2xl font-bold text-pink-400">Movie Madness</h1>
+        <ul class="hidden md:flex gap-8 text-slate-300 font-medium">
+          <li class="hover:text-white cursor-pointer transition">Home</li>
+          <li class="hover:text-white cursor-pointer transition">About</li>
+          <li class="hover:text-white cursor-pointer transition">Contact</li>
+        </ul>
+        <button class="md:hidden text-slate-300 hover:text-white">☰</button>
+      </nav>
+    </header>
+
+    <!-- HERO + SEARCH -->
+    <section
+      class="flex flex-col items-center justify-center text-center py-12 px-4 bg-gradient-to-b from-slate-900 to-slate-800"
+    >
+      <img
+        src="./image/movie_madness_logo.svg"
+        alt="Movie Madness logo"
+        class="mx-auto w-48 sm:w-64 md:w-80 lg:w-96 mb-6"
+      />
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2">
+        Discover Your Next Favorite Movie
+      </h2>
+      <p class="text-slate-400 max-w-xl mx-auto mb-6">
+        Search millions of movies, explore genres, and uncover hidden gems.
+      </p>
+
+      <form
+        id="search-form"
+        class="flex flex-col sm:flex-row gap-4 max-w-xl w-full mx-auto"
+      >
+        <input
+          id="search"
+          type="text"
+          placeholder="Search by title, genre, or year..."
+          class="flex-1 px-4 py-3 rounded-lg bg-slate-800 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500"
+        />
+        <button
+          type="submit"
+          id="search-button"
+          class="px-6 py-3 bg-amber-500 text-black font-semibold rounded-lg hover:bg-amber-600 transition active:scale-95"
+        >
+          Search
+        </button>
+      </form>
+    </section>
+
+    <!-- MOVIES + SIMILAR -->
+    <main class="flex-grow max-w-7xl mx-auto px-6 py-12 flex flex-col gap-12">
+      <!-- Movies -->
+      <section>
+        <h3 class="text-2xl font-bold mb-6">Search Results</h3>
+        <p id="loading" class="text-center text-slate-400 hidden">
+          Loading movies...
+        </p>
+        <div
+          id="movie-grid"
+          class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6"
+        ></div>
+      </section>
+
+      <!-- Similar Movies Slideshow -->
+      <section id="similar-section" class="hidden">
+        <h3 class="text-2xl font-bold mb-4">Similar Movies</h3>
+        <div
+          id="similar-movies-carousel"
+          class="flex gap-4 overflow-x-auto pb-4"
+        >
+          <!-- Slideshow Cards Here -->
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 text-center py-6 mt-auto">
+      <h3 class="text-pink-400 font-semibold mb-2">“Movies. Mayhem. Magic.”</h3>
+      <p class="text-sm">
+        © 2026 Movie Madness. All rights reserved. Imani Moore
+      </p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

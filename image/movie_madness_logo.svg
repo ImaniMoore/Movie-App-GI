@@ -1,0 +1,94 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffc4dd;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffe5f0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="filmGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff69b4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff1493;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffed4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffed4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+    <clipPath id="circleClip">
+      <circle cx="200" cy="200" r="190"/>
+    </clipPath>
+  </defs>
+  
+  <g clip-path="url(#circleClip)">
+  <!-- Outer circle background -->
+  <circle cx="200" cy="200" r="190" fill="url(#bgGrad)" filter="url(#shadow)"/>
+  
+  <!-- Inner decorative circle -->
+  <circle cx="200" cy="200" r="175" fill="none" stroke="#ffed4e" stroke-width="3" opacity="0.8"/>
+  
+  <!-- Film strip segments around circle -->
+  <g opacity="0.9">
+    <!-- Top film strip -->
+    <rect x="170" y="40" width="60" height="30" fill="url(#filmGrad)" rx="3"/>
+    <rect x="175" y="45" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="187" y="45" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="199" y="45" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="211" y="45" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="175" y="57" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="187" y="57" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="199" y="57" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="211" y="57" width="8" height="8" fill="#2d1b3d"/>
+    
+    <!-- Bottom film strip -->
+    <rect x="170" y="330" width="60" height="30" fill="url(#filmGrad)" rx="3"/>
+    <rect x="175" y="335" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="187" y="335" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="199" y="335" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="211" y="335" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="175" y="347" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="187" y="347" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="199" y="347" width="8" height="8" fill="#2d1b3d"/>
+    <rect x="211" y="347" width="8" height="8" fill="#2d1b3d"/>
+  </g>
+  
+  <!-- Clapperboard -->
+  <g transform="translate(125, 110)">
+    <rect x="0" y="15" width="60" height="40" fill="#fff" stroke="#2d1b3d" stroke-width="2"/>
+    <polygon points="0,0 60,0 57,15 3,15" fill="url(#filmGrad)" stroke="#2d1b3d" stroke-width="2"/>
+    <line x1="12" y1="0" x2="9" y2="15" stroke="#2d1b3d" stroke-width="2.5"/>
+    <line x1="28" y1="0" x2="25" y2="15" stroke="#2d1b3d" stroke-width="2.5"/>
+    <line x1="44" y1="0" x2="41" y2="15" stroke="#2d1b3d" stroke-width="2.5"/>
+  </g>
+  
+  <!-- Popcorn -->
+  <g transform="translate(215, 115)">
+    <path d="M 8,25 L 12,50 L 38,50 L 42,25 Z" fill="#ff69b4" stroke="#2d1b3d" stroke-width="2"/>
+    <circle cx="17" cy="22" r="5" fill="#ffed4e"/>
+    <circle cx="25" cy="19" r="6" fill="#fff9c4"/>
+    <circle cx="33" cy="22" r="5" fill="#ffd700"/>
+    <circle cx="21" cy="24" r="4" fill="#ffed4e"/>
+    <circle cx="29" cy="24" r="4" fill="#fff9c4"/>
+  </g>
+  
+  <!-- Stars decoration -->
+  <g fill="#ffd700" opacity="0.8">
+    <path d="M 80,180 L 85,190 L 95,192 L 87,200 L 89,210 L 80,205 L 71,210 L 73,200 L 65,192 L 75,190 Z"/>
+    <path d="M 320,180 L 325,190 L 335,192 L 327,200 L 329,210 L 320,205 L 311,210 L 313,200 L 305,192 L 315,190 Z"/>
+  </g>
+  
+  <!-- Border circle -->
+  <circle cx="200" cy="200" r="190" fill="none" stroke="#2d1b3d" stroke-width="4"/>
+  </g>
+  
+  <!-- Text with black outline (outside clip path) -->
+  <text x="200" y="230" font-family="Arial Black, sans-serif" font-size="48" font-weight="bold" fill="none" stroke="#000" stroke-width="3" text-anchor="middle">MOVIE</text>
+  <text x="200" y="230" font-family="Arial Black, sans-serif" font-size="48" font-weight="bold" fill="url(#textGrad)" text-anchor="middle" filter="url(#shadow)">MOVIE</text>
+  <text x="200" y="280" font-family="Arial Black, sans-serif" font-size="48" font-weight="bold" fill="none" stroke="#000" stroke-width="3" text-anchor="middle">MADNESS</text>
+  <text x="200" y="280" font-family="Arial Black, sans-serif" font-size="48" font-weight="bold" fill="url(#textGrad)" text-anchor="middle" filter="url(#shadow)">MADNESS</text>
+</svg>
